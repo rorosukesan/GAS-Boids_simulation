@@ -1,0 +1,8 @@
+{
+  "name": "ボイド・シミュレーター v3 test",
+  "description": "クレイグ・レイノルズのボイド（Boids）アルゴリズムに基づいた、群衆行動のインタラクティブ・シミュレーター。分離、整列、結合のパラメータをリアルタイムで操作し、複雑な創発的挙動を観察できます。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
